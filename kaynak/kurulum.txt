@@ -1,0 +1,17 @@
+PENCERE DÜZENİ
+
+ENGLISH
+1. Drag "Pencere Düzeni" onto the Applications folder, then open it from Applications.
+2. The app is not notarized by Apple, so macOS blocks the first launch. Close the warning, then go to
+   System Settings > Privacy & Security, scroll down and click "Open Anyway".
+3. Allow it in System Settings > Privacy & Security > Accessibility. It needs this to move windows.
+4. Arrange your windows, click the menu bar icon and choose "Save this layout".
+
+TÜRKÇE
+1. "Pencere Düzeni"ni Applications klasörüne sürükle, sonra Uygulamalar'dan aç.
+2. Uygulama Apple'ın onayından (notarization) geçmedi, bu yüzden macOS ilk açılışı engeller. Uyarıyı kapat,
+   Sistem Ayarları > Gizlilik ve Güvenlik'e git, aşağı kaydır ve "Yine de Aç"a bas.
+3. Sistem Ayarları > Gizlilik ve Güvenlik > Erişilebilirlik'te izin ver. Pencereleri taşımak için gerekli.
+4. Pencerelerini diz, menü çubuğundaki simgeye tıkla ve "Bu düzeni kaydet"i seç.
+
+https://github.com/mezamorta/pencere-duzeni
